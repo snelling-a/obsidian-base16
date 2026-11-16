@@ -101,6 +101,8 @@ settings:
         value: base16-brushtrees
       - label: "Cacao"
         value: base16-cacao
+      - label: "carbonfox"
+        value: base16-carbonfox
       - label: "caroline"
         value: base16-caroline
       - label: "Catppuccin Frappe"
@@ -165,6 +167,10 @@ settings:
         value: base16-darktooth
       - label: "Dark Violet"
         value: base16-darkviolet
+      - label: "dawnfox"
+        value: base16-dawnfox
+      - label: "dayfox"
+        value: base16-dayfox
       - label: "Decaf"
         value: base16-decaf
       - label: "Deep Oceanic Next"
@@ -177,6 +183,8 @@ settings:
         value: base16-dirtysea
       - label: "Dracula"
         value: base16-dracula
+      - label: "duskfox"
+        value: base16-duskfox
       - label: "Edge"
         value: base16-edge
       - label: "Eighties"
@@ -371,10 +379,14 @@ settings:
         value: base16-nebula
       - label: "Neovim"
         value: base16-neovim
+      - label: "nightfox"
+        value: base16-nightfox
       - label: "Noche"
         value: base16-noche
       - label: "Nord"
         value: base16-nord
+      - label: "nordfox"
+        value: base16-nordfox
       - label: "Nova"
         value: base16-nova
       - label: "Ocean"
@@ -511,6 +523,18 @@ settings:
         value: base16-stella
       - label: "Still Alive"
         value: base16-still-alive
+      - label: "Stranger Theme Dimension X"
+        value: base16-stranger-theme-dimension-x
+      - label: "Stranger Theme Hawkins"
+        value: base16-stranger-theme-hawkins
+      - label: "Stranger Theme Starcourt"
+        value: base16-stranger-theme-starcourt
+      - label: "Stranger Theme The Lab"
+        value: base16-stranger-theme-the-lab
+      - label: "Stranger Theme Tigers"
+        value: base16-stranger-theme-tigers
+      - label: "Stranger Theme Upside Down"
+        value: base16-stranger-theme-upside-down
       - label: "summercamp"
         value: base16-summercamp
       - label: "Summerfruit"
@@ -525,6 +549,8 @@ settings:
         value: base16-tarot
       - label: "tender"
         value: base16-tender
+      - label: "terafox"
+        value: base16-terafox
       - label: "Terracotta"
         value: base16-terracotta
       - label: "Tinta"
@@ -3267,6 +3293,47 @@ settings:
   --base02-alpha: rgba(58, 40, 30, 0.6);
 }
 
+.base16-carbonfox {
+  --base00: #161616;
+  --base00-rgb: 22, 22, 22;
+  --base01: #252525;
+  --base01-rgb: 37, 37, 37;
+  --base02: #353535;
+  --base02-rgb: 53, 53, 53;
+  --base03: #484848;
+  --base03-rgb: 72, 72, 72;
+  --base04: #7b7c7e;
+  --base04-rgb: 123, 124, 126;
+  --base05: #f2f4f8;
+  --base05-rgb: 242, 244, 248;
+  --base06: #b6b8bb;
+  --base06-rgb: 182, 184, 187;
+  --base07: #e4e4e5;
+  --base07-rgb: 228, 228, 229;
+  --base08: #ee5396;
+  --base08-rgb: 238, 83, 150;
+  --base09: #3ddbd9;
+  --base09-rgb: 61, 219, 217;
+  --base0A: #08bdba;
+  --base0A-rgb: 8, 189, 186;
+  --base0B: #25be6a;
+  --base0B-rgb: 37, 190, 106;
+  --base0C: #33b1ff;
+  --base0C-rgb: 51, 177, 255;
+  --base0D: #78a9ff;
+  --base0D-rgb: 120, 169, 255;
+  --base0E: #be95ff;
+  --base0E-rgb: 190, 149, 255;
+  --base0F: #ff7eb6;
+  --base0F-rgb: 255, 126, 182;
+  --base0D-h: 218;
+  --base0D-s: 100%;
+  --base0D-l: 74%;
+  --base0D-light: #92c3ff;
+  --base0A-alpha: rgba(8, 189, 186, 0.3);
+  --base02-alpha: rgba(53, 53, 53, 0.6);
+}
+
 .base16-caroline {
   --base00: #1c1213;
   --base00-rgb: 28, 18, 19;
@@ -4743,6 +4810,88 @@ settings:
   --base02-alpha: rgba(67, 45, 89, 0.6);
 }
 
+.base16-dawnfox {
+  --base00: #faf4ed;
+  --base00-rgb: 250, 244, 237;
+  --base01: #ebe0df;
+  --base01-rgb: 235, 224, 223;
+  --base02: #ebdfe4;
+  --base02-rgb: 235, 223, 228;
+  --base03: #5f5695;
+  --base03-rgb: 95, 86, 149;
+  --base04: #a8a3b3;
+  --base04-rgb: 168, 163, 179;
+  --base05: #575279;
+  --base05-rgb: 87, 82, 121;
+  --base06: #625c87;
+  --base06-rgb: 98, 92, 135;
+  --base07: #e6ebf3;
+  --base07-rgb: 230, 235, 243;
+  --base08: #b4637a;
+  --base08-rgb: 180, 99, 122;
+  --base09: #d7827e;
+  --base09-rgb: 215, 130, 126;
+  --base0A: #ea9d34;
+  --base0A-rgb: 234, 157, 52;
+  --base0B: #618774;
+  --base0B-rgb: 97, 135, 116;
+  --base0C: #56949f;
+  --base0C-rgb: 86, 148, 159;
+  --base0D: #286983;
+  --base0D-rgb: 40, 105, 131;
+  --base0E: #907aa9;
+  --base0E-rgb: 144, 122, 169;
+  --base0F: #d685af;
+  --base0F-rgb: 214, 133, 175;
+  --base0D-h: 197;
+  --base0D-s: 53%;
+  --base0D-l: 34%;
+  --base0D-light: #42839d;
+  --base0A-alpha: rgba(234, 157, 52, 0.3);
+  --base02-alpha: rgba(235, 223, 228, 0.6);
+}
+
+.base16-dayfox {
+  --base00: #f6f2ee;
+  --base00-rgb: 246, 242, 238;
+  --base01: #dbd1dd;
+  --base01-rgb: 219, 209, 221;
+  --base02: #d3c7bb;
+  --base02-rgb: 211, 199, 187;
+  --base03: #534c45;
+  --base03-rgb: 83, 76, 69;
+  --base04: #824d5b;
+  --base04-rgb: 130, 77, 91;
+  --base05: #3d2b5a;
+  --base05-rgb: 61, 43, 90;
+  --base06: #643f61;
+  --base06-rgb: 100, 63, 97;
+  --base07: #f4ece6;
+  --base07-rgb: 244, 236, 230;
+  --base08: #a5222f;
+  --base08-rgb: 165, 34, 47;
+  --base09: #955f61;
+  --base09-rgb: 149, 95, 97;
+  --base0A: #ac5402;
+  --base0A-rgb: 172, 84, 2;
+  --base0B: #396847;
+  --base0B-rgb: 57, 104, 71;
+  --base0C: #287980;
+  --base0C-rgb: 40, 121, 128;
+  --base0D: #2848a9;
+  --base0D-rgb: 40, 72, 169;
+  --base0E: #6e33ce;
+  --base0E-rgb: 110, 51, 206;
+  --base0F: #a440b5;
+  --base0F-rgb: 164, 64, 181;
+  --base0D-h: 225;
+  --base0D-s: 62%;
+  --base0D-l: 41%;
+  --base0D-light: #4262c3;
+  --base0A-alpha: rgba(172, 84, 2, 0.3);
+  --base02-alpha: rgba(211, 199, 187, 0.6);
+}
+
 .base16-decaf {
   --base00: #2d2d2d;
   --base00-rgb: 45, 45, 45;
@@ -5028,6 +5177,47 @@ settings:
   --base0D-light: #d7adff;
   --base0A-alpha: rgba(241, 250, 140, 0.3);
   --base02-alpha: rgba(68, 71, 90, 0.6);
+}
+
+.base16-duskfox {
+  --base00: #232136;
+  --base00-rgb: 35, 33, 54;
+  --base01: #2d2a45;
+  --base01-rgb: 45, 42, 69;
+  --base02: #373354;
+  --base02-rgb: 55, 51, 84;
+  --base03: #47407d;
+  --base03-rgb: 71, 64, 125;
+  --base04: #6e6a86;
+  --base04-rgb: 110, 106, 134;
+  --base05: #e0def4;
+  --base05-rgb: 224, 222, 244;
+  --base06: #cdcbe0;
+  --base06-rgb: 205, 203, 224;
+  --base07: #e2e0f7;
+  --base07-rgb: 226, 224, 247;
+  --base08: #eb6f92;
+  --base08-rgb: 235, 111, 146;
+  --base09: #ea9a97;
+  --base09-rgb: 234, 154, 151;
+  --base0A: #f6c177;
+  --base0A-rgb: 246, 193, 119;
+  --base0B: #a3be8c;
+  --base0B-rgb: 163, 190, 140;
+  --base0C: #9ccfd8;
+  --base0C-rgb: 156, 207, 216;
+  --base0D: #569fba;
+  --base0D-rgb: 86, 159, 186;
+  --base0E: #c4a7e7;
+  --base0E-rgb: 196, 167, 231;
+  --base0F: #eb98c3;
+  --base0F-rgb: 235, 152, 195;
+  --base0D-h: 196;
+  --base0D-s: 42%;
+  --base0D-l: 53%;
+  --base0D-light: #70b9d4;
+  --base0A-alpha: rgba(246, 193, 119, 0.3);
+  --base02-alpha: rgba(55, 51, 84, 0.6);
 }
 
 .theme-dark.base16-edge {
@@ -9745,6 +9935,47 @@ settings:
   --base02-alpha: rgba(155, 158, 164, 0.6);
 }
 
+.base16-nightfox {
+  --base00: #192330;
+  --base00-rgb: 25, 35, 48;
+  --base01: #212e3f;
+  --base01-rgb: 33, 46, 63;
+  --base02: #29394f;
+  --base02-rgb: 41, 57, 79;
+  --base03: #575860;
+  --base03-rgb: 87, 88, 96;
+  --base04: #71839b;
+  --base04-rgb: 113, 131, 155;
+  --base05: #cdcecf;
+  --base05-rgb: 205, 206, 207;
+  --base06: #aeafb0;
+  --base06-rgb: 174, 175, 176;
+  --base07: #e4e4e5;
+  --base07-rgb: 228, 228, 229;
+  --base08: #c94f6d;
+  --base08-rgb: 201, 79, 109;
+  --base09: #f4a261;
+  --base09-rgb: 244, 162, 97;
+  --base0A: #dbc074;
+  --base0A-rgb: 219, 192, 116;
+  --base0B: #81b29a;
+  --base0B-rgb: 129, 178, 154;
+  --base0C: #63cdcf;
+  --base0C-rgb: 99, 205, 207;
+  --base0D: #719cd6;
+  --base0D-rgb: 113, 156, 214;
+  --base0E: #9d79d6;
+  --base0E-rgb: 157, 121, 214;
+  --base0F: #d67ad2;
+  --base0F-rgb: 214, 122, 210;
+  --base0D-h: 214;
+  --base0D-s: 55%;
+  --base0D-l: 64%;
+  --base0D-light: #8bb6f0;
+  --base0A-alpha: rgba(219, 192, 116, 0.3);
+  --base02-alpha: rgba(41, 57, 79, 0.6);
+}
+
 .base16-noche {
   --base00: #0C0E16;
   --base00-rgb: 12, 14, 22;
@@ -9866,6 +10097,47 @@ settings:
   --base0D-light: #5588c2;
   --base0A-alpha: rgba(154, 117, 0, 0.3);
   --base02-alpha: rgba(184, 197, 219, 0.6);
+}
+
+.base16-nordfox {
+  --base00: #2e3440;
+  --base00-rgb: 46, 52, 64;
+  --base01: #39404f;
+  --base01-rgb: 57, 64, 79;
+  --base02: #444c5e;
+  --base02-rgb: 68, 76, 94;
+  --base03: #465780;
+  --base03-rgb: 70, 87, 128;
+  --base04: #7e8188;
+  --base04-rgb: 126, 129, 136;
+  --base05: #cdcecf;
+  --base05-rgb: 205, 206, 207;
+  --base06: #abb1bb;
+  --base06-rgb: 171, 177, 187;
+  --base07: #e7ecf4;
+  --base07-rgb: 231, 236, 244;
+  --base08: #bf616a;
+  --base08-rgb: 191, 97, 106;
+  --base09: #c9826b;
+  --base09-rgb: 201, 130, 107;
+  --base0A: #ebcb8b;
+  --base0A-rgb: 235, 203, 139;
+  --base0B: #a3be8c;
+  --base0B-rgb: 163, 190, 140;
+  --base0C: #88c0d0;
+  --base0C-rgb: 136, 192, 208;
+  --base0D: #81a1c1;
+  --base0D-rgb: 129, 161, 193;
+  --base0E: #b48ead;
+  --base0E-rgb: 180, 142, 173;
+  --base0F: #bf88bc;
+  --base0F-rgb: 191, 136, 188;
+  --base0D-h: 210;
+  --base0D-s: 34%;
+  --base0D-l: 63%;
+  --base0D-light: #9bbbdb;
+  --base0A-alpha: rgba(235, 203, 139, 0.3);
+  --base02-alpha: rgba(68, 76, 94, 0.6);
 }
 
 .base16-nova {
@@ -13230,6 +13502,252 @@ settings:
   --base02-alpha: rgba(189, 189, 189, 0.6);
 }
 
+.base16-stranger-theme-dimension-x {
+  --base00: #1e1a1a;
+  --base00-rgb: 30, 26, 26;
+  --base01: #322e2e;
+  --base01-rgb: 50, 46, 46;
+  --base02: #523535;
+  --base02-rgb: 82, 53, 53;
+  --base03: #9a7c7c;
+  --base03-rgb: 154, 124, 124;
+  --base04: #b8a5a5;
+  --base04-rgb: 184, 165, 165;
+  --base05: #e8d5d5;
+  --base05-rgb: 232, 213, 213;
+  --base06: #f4e1e1;
+  --base06-rgb: 244, 225, 225;
+  --base07: #ffffff;
+  --base07-rgb: 255, 255, 255;
+  --base08: #ff55aa;
+  --base08-rgb: 255, 85, 170;
+  --base09: #ff6b6b;
+  --base09-rgb: 255, 107, 107;
+  --base0A: #bca89f;
+  --base0A-rgb: 188, 168, 159;
+  --base0B: #8b7355;
+  --base0B-rgb: 139, 115, 85;
+  --base0C: #d19a66;
+  --base0C-rgb: 209, 154, 102;
+  --base0D: #c678dd;
+  --base0D-rgb: 198, 120, 221;
+  --base0E: #e06c75;
+  --base0E-rgb: 224, 108, 117;
+  --base0F: #d74343;
+  --base0F-rgb: 215, 67, 67;
+  --base0D-h: 286;
+  --base0D-s: 60%;
+  --base0D-l: 67%;
+  --base0D-light: #e092f7;
+  --base0A-alpha: rgba(188, 168, 159, 0.3);
+  --base02-alpha: rgba(82, 53, 53, 0.6);
+}
+
+.base16-stranger-theme-hawkins {
+  --base00: #2c2218;
+  --base00-rgb: 44, 34, 24;
+  --base01: #40362c;
+  --base01-rgb: 64, 54, 44;
+  --base02: #4d4339;
+  --base02-rgb: 77, 67, 57;
+  --base03: #9e8766;
+  --base03-rgb: 158, 135, 102;
+  --base04: #b8ac98;
+  --base04-rgb: 184, 172, 152;
+  --base05: #e8dcc8;
+  --base05-rgb: 232, 220, 200;
+  --base06: #f4e8d4;
+  --base06-rgb: 244, 232, 212;
+  --base07: #ffffff;
+  --base07-rgb: 255, 255, 255;
+  --base08: #bf616a;
+  --base08-rgb: 191, 97, 106;
+  --base09: #d08770;
+  --base09-rgb: 208, 135, 112;
+  --base0A: #ebcb8b;
+  --base0A-rgb: 235, 203, 139;
+  --base0B: #a3be8c;
+  --base0B-rgb: 163, 190, 140;
+  --base0C: #88c0d0;
+  --base0C-rgb: 136, 192, 208;
+  --base0D: #b48ead;
+  --base0D-rgb: 180, 142, 173;
+  --base0E: #d4a574;
+  --base0E-rgb: 212, 165, 116;
+  --base0F: #a85f48;
+  --base0F-rgb: 168, 95, 72;
+  --base0D-h: 311;
+  --base0D-s: 20%;
+  --base0D-l: 63%;
+  --base0D-light: #cea8c7;
+  --base0A-alpha: rgba(235, 203, 139, 0.3);
+  --base02-alpha: rgba(77, 67, 57, 0.6);
+}
+
+.base16-stranger-theme-starcourt {
+  --base00: #1a1a2e;
+  --base00-rgb: 26, 26, 46;
+  --base01: #2e2e42;
+  --base01-rgb: 46, 46, 66;
+  --base02: #3d3d66;
+  --base02-rgb: 61, 61, 102;
+  --base03: #8c77c3;
+  --base03-rgb: 140, 119, 195;
+  --base04: #bababa;
+  --base04-rgb: 186, 186, 186;
+  --base05: #eaeaea;
+  --base05-rgb: 234, 234, 234;
+  --base06: #f6f6f6;
+  --base06-rgb: 246, 246, 246;
+  --base07: #ffffff;
+  --base07-rgb: 255, 255, 255;
+  --base08: #ff6b6b;
+  --base08-rgb: 255, 107, 107;
+  --base09: #ffb347;
+  --base09-rgb: 255, 179, 71;
+  --base0A: #ffd700;
+  --base0A-rgb: 255, 215, 0;
+  --base0B: #00fa9a;
+  --base0B-rgb: 0, 250, 154;
+  --base0C: #00ced1;
+  --base0C-rgb: 0, 206, 209;
+  --base0D: #ba55d3;
+  --base0D-rgb: 186, 85, 211;
+  --base0E: #ff1493;
+  --base0E-rgb: 255, 20, 147;
+  --base0F: #d78b1f;
+  --base0F-rgb: 215, 139, 31;
+  --base0D-h: 288;
+  --base0D-s: 59%;
+  --base0D-l: 58%;
+  --base0D-light: #d46fed;
+  --base0A-alpha: rgba(255, 215, 0, 0.3);
+  --base02-alpha: rgba(61, 61, 102, 0.6);
+}
+
+.base16-stranger-theme-the-lab {
+  --base00: #1a1d26;
+  --base00-rgb: 26, 29, 38;
+  --base01: #2e313a;
+  --base01-rgb: 46, 49, 58;
+  --base02: #3c3f48;
+  --base02-rgb: 60, 63, 72;
+  --base03: #73879c;
+  --base03-rgb: 115, 135, 156;
+  --base04: #b0b5bc;
+  --base04-rgb: 176, 181, 188;
+  --base05: #e0e5ec;
+  --base05-rgb: 224, 229, 236;
+  --base06: #ecf1f8;
+  --base06-rgb: 236, 241, 248;
+  --base07: #ffffff;
+  --base07-rgb: 255, 255, 255;
+  --base08: #ff4136;
+  --base08-rgb: 255, 65, 54;
+  --base09: #ff851b;
+  --base09-rgb: 255, 133, 27;
+  --base0A: #ffdc00;
+  --base0A-rgb: 255, 220, 0;
+  --base0B: #2ecc40;
+  --base0B-rgb: 46, 204, 64;
+  --base0C: #39cccc;
+  --base0C-rgb: 57, 204, 204;
+  --base0D: #b10dc9;
+  --base0D-rgb: 177, 13, 201;
+  --base0E: #7fdbff;
+  --base0E-rgb: 127, 219, 255;
+  --base0F: #d75d00;
+  --base0F-rgb: 215, 93, 0;
+  --base0D-h: 292;
+  --base0D-s: 88%;
+  --base0D-l: 42%;
+  --base0D-light: #cb27e3;
+  --base0A-alpha: rgba(255, 220, 0, 0.3);
+  --base02-alpha: rgba(60, 63, 72, 0.6);
+}
+
+.base16-stranger-theme-tigers {
+  --base00: #181e18;
+  --base00-rgb: 24, 30, 24;
+  --base01: #2c322c;
+  --base01-rgb: 44, 50, 44;
+  --base02: #38463a;
+  --base02-rgb: 56, 70, 58;
+  --base03: #758975;
+  --base03-rgb: 117, 137, 117;
+  --base04: #c5c5c5;
+  --base04-rgb: 197, 197, 197;
+  --base05: #f5f5f5;
+  --base05-rgb: 245, 245, 245;
+  --base06: #ffffff;
+  --base06-rgb: 255, 255, 255;
+  --base07: #ffffff;
+  --base07-rgb: 255, 255, 255;
+  --base08: #cc6666;
+  --base08-rgb: 204, 102, 102;
+  --base09: #de935f;
+  --base09-rgb: 222, 147, 95;
+  --base0A: #f0c674;
+  --base0A-rgb: 240, 198, 116;
+  --base0B: #b5bd68;
+  --base0B-rgb: 181, 189, 104;
+  --base0C: #81a2be;
+  --base0C-rgb: 129, 162, 190;
+  --base0D: #b294bb;
+  --base0D-rgb: 178, 148, 187;
+  --base0E: #ff7f2a;
+  --base0E-rgb: 255, 127, 42;
+  --base0F: #b66b37;
+  --base0F-rgb: 182, 107, 55;
+  --base0D-h: 286;
+  --base0D-s: 22%;
+  --base0D-l: 66%;
+  --base0D-light: #ccaed5;
+  --base0A-alpha: rgba(240, 198, 116, 0.3);
+  --base02-alpha: rgba(56, 70, 58, 0.6);
+}
+
+.base16-stranger-theme-upside-down {
+  --base00: #0d1117;
+  --base00-rgb: 13, 17, 23;
+  --base01: #21252b;
+  --base01-rgb: 33, 37, 43;
+  --base02: #2a3c4a;
+  --base02-rgb: 42, 60, 74;
+  --base03: #7a8495;
+  --base03-rgb: 122, 132, 149;
+  --base04: #c8c8c2;
+  --base04-rgb: 200, 200, 194;
+  --base05: #f8f8f2;
+  --base05-rgb: 248, 248, 242;
+  --base06: #fffffe;
+  --base06-rgb: 255, 255, 254;
+  --base07: #ffffff;
+  --base07-rgb: 255, 255, 255;
+  --base08: #e06c75;
+  --base08-rgb: 224, 108, 117;
+  --base09: #d19a66;
+  --base09-rgb: 209, 154, 102;
+  --base0A: #e5c07b;
+  --base0A-rgb: 229, 192, 123;
+  --base0B: #98c379;
+  --base0B-rgb: 152, 195, 121;
+  --base0C: #56b6c2;
+  --base0C-rgb: 86, 182, 194;
+  --base0D: #61afef;
+  --base0D-rgb: 97, 175, 239;
+  --base0E: #c678dd;
+  --base0E-rgb: 198, 120, 221;
+  --base0F: #a9723e;
+  --base0F-rgb: 169, 114, 62;
+  --base0D-h: 207;
+  --base0D-s: 82%;
+  --base0D-l: 66%;
+  --base0D-light: #7bc9ff;
+  --base0A-alpha: rgba(229, 192, 123, 0.3);
+  --base02-alpha: rgba(42, 60, 74, 0.6);
+}
+
 .base16-summercamp {
   --base00: #1c1810;
   --base00-rgb: 28, 24, 16;
@@ -13638,6 +14156,47 @@ settings:
   --base0D-light: #cdf8ff;
   --base0A-alpha: rgba(255, 194, 75, 0.3);
   --base02-alpha: rgba(72, 72, 72, 0.6);
+}
+
+.base16-terafox {
+  --base00: #152528;
+  --base00-rgb: 21, 37, 40;
+  --base01: #1d3337;
+  --base01-rgb: 29, 51, 55;
+  --base02: #254147;
+  --base02-rgb: 37, 65, 71;
+  --base03: #4e5157;
+  --base03-rgb: 78, 81, 87;
+  --base04: #587b7b;
+  --base04-rgb: 88, 123, 123;
+  --base05: #e6eaea;
+  --base05-rgb: 230, 234, 234;
+  --base06: #cbd9d8;
+  --base06-rgb: 203, 217, 216;
+  --base07: #eeeeee;
+  --base07-rgb: 238, 238, 238;
+  --base08: #e85c51;
+  --base08-rgb: 232, 92, 81;
+  --base09: #ff8349;
+  --base09-rgb: 255, 131, 73;
+  --base0A: #fda47f;
+  --base0A-rgb: 253, 164, 127;
+  --base0B: #7aa4a1;
+  --base0B-rgb: 122, 164, 161;
+  --base0C: #a1cdd8;
+  --base0C-rgb: 161, 205, 216;
+  --base0D: #5a93aa;
+  --base0D-rgb: 90, 147, 170;
+  --base0E: #ad5c7c;
+  --base0E-rgb: 173, 92, 124;
+  --base0F: #cb7985;
+  --base0F-rgb: 203, 121, 133;
+  --base0D-h: 197;
+  --base0D-s: 32%;
+  --base0D-l: 51%;
+  --base0D-light: #74adc4;
+  --base0A-alpha: rgba(253, 164, 127, 0.3);
+  --base02-alpha: rgba(37, 65, 71, 0.6);
 }
 
 .theme-dark.base16-terracotta {
