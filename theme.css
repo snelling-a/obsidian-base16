@@ -331,6 +331,8 @@ settings:
         value: base16-kissa-macchiato
       - label: "Lahabana"
         value: base16-lahabana
+      - label: "Lavense"
+        value: base16-lavense
       - label: "Lichen Chartreuse"
         value: base16-lichen-chartreuse
       - label: "lime"
@@ -8822,6 +8824,47 @@ settings:
   --base0D-light: #ffad6d;
   --base0A-alpha: rgba(229, 255, 157, 0.3);
   --base02-alpha: rgba(52, 51, 53, 0.6);
+}
+
+.base16-lavense {
+  --base00: #4c143e;
+  --base00-rgb: 76, 20, 62;
+  --base01: #5b1f4b;
+  --base01-rgb: 91, 31, 75;
+  --base02: #6a2b58;
+  --base02-rgb: 106, 43, 88;
+  --base03: #773764;
+  --base03-rgb: 119, 55, 100;
+  --base04: #834570;
+  --base04-rgb: 131, 69, 112;
+  --base05: #bca3b2;
+  --base05-rgb: 188, 163, 178;
+  --base06: #c4b4be;
+  --base06-rgb: 196, 180, 190;
+  --base07: #cdc4c9;
+  --base07-rgb: 205, 196, 201;
+  --base08: #f49ab6;
+  --base08-rgb: 244, 154, 182;
+  --base09: #f3a286;
+  --base09-rgb: 243, 162, 134;
+  --base0A: #deb250;
+  --base0A-rgb: 222, 178, 80;
+  --base0B: #80d16e;
+  --base0B-rgb: 128, 209, 110;
+  --base0C: #54d1bc;
+  --base0C-rgb: 84, 209, 188;
+  --base0D: #a3b7f3;
+  --base0D-rgb: 163, 183, 243;
+  --base0E: #d0a4f0;
+  --base0E-rgb: 208, 164, 240;
+  --base0F: #ec9ad1;
+  --base0F-rgb: 236, 154, 209;
+  --base0D-h: 225;
+  --base0D-s: 77%;
+  --base0D-l: 80%;
+  --base0D-light: #bdd1ff;
+  --base0A-alpha: rgba(222, 178, 80, 0.3);
+  --base02-alpha: rgba(106, 43, 88, 0.6);
 }
 
 .theme-dark.base16-lichen-chartreuse {
